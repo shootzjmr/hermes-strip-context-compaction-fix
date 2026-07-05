@@ -1,0 +1,12 @@
+name: telegram-strip-compaction-watcher
+version: 0.1.0
+description: Defense-in-depth watcher that drops context-compaction handoff blocks from user-visible responses.
+author: shootzjmr
+license: MIT
+homepage: https://github.com/shootzjmr/hermes-strip-context-compaction-fix
+
+events:
+  - response:final
+
+priority: high
+enabled: true
